@@ -16,14 +16,6 @@ I am Krishna Saraswat, currently pursuing my Bachelor of Computer Applications (
 
 
 
-<h2>My GitHub Stats <a href="https://media.giphy.com/media/MF3pE1wwVczhKkaSlg/giphy.gif"><img align="center" src="https://media.giphy.com/media/MF3pE1wwVczhKkaSlg/giphy.gif" height="40" alt="DataChart-gif"></a> </h2>
-<p align="center"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=Lalit-Kumar-Badhotiya&theme=monokai" alt="" /></a> </p>
-
-
-
-
-<p><img align="right" width="375px" src="https://github.com/Lalit-Kumar-Badhotiya/Lalit-Kumar-Badhotiya/blob/main/Media/animation_500_kxa883sd.gif"/></p>
-
 ## ⚡ Technologies
 
 ### 📜 Languages
